@@ -1,8 +1,9 @@
 /* Lets you compare the site designs on the live domain.
+   Browsers cache this file for hours: when you change it, raise the ?v= number in each page.
    When you have picked one: delete this file, its <script> tag in each page,
    and the pages you no longer need. The chosen design must be index.html. */
 (() => {
-  const versions = [['./', 'Laptop'], ['shelf.html', 'Shelf'], ['big-name.html', 'Big name'], ['particles.html', 'Particles'], ['glass.html', 'Glass']];
+  const versions = [['./', 'Laptop'], ['shelf.html', 'Shelf'], ['big-name.html', 'Big name'], ['particles.html', 'Particles'], ['mono.html', 'Mono'], ['film.html', 'Film']];
   const page = location.pathname.split('/').pop().replace(/\.html$/, '');
   const current = Math.max(0, versions.findIndex(([href]) => href.replace('.html', '') === page));
   const host = document.createElement('div');

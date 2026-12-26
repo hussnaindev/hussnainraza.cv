@@ -130,7 +130,7 @@ let tm=new THREE.Vector3(99,99,0),lx=0,ly=0,gx=0,gy=0,last=performance.now(),see
 (function f(n){n=n||performance.now();const dt=Math.min(.05,(n-last)/1e3);last=n;if(!still)U.t.value+=dt;U.born.value=Math.min(1,U.born.value+dt*.55);U.s.value+=(goal-U.s.value)*(still?1:1-Math.exp(-dt*5));
  if(!still){const m=U.m.value;m.lerp(tm,1-Math.exp(-dt*12));const vx=tm.x-lx,vy=tm.y-ly;lx=tm.x;ly=tm.y;U.mv.value.x+=(Math.max(-1,Math.min(1,vx*2.5))-U.mv.value.x)*.12;U.mv.value.y+=(Math.max(-1,Math.min(1,vy*2.5))-U.mv.value.y)*.12;const sp=Math.min(1,Math.hypot(vx,vy)*7);U.force.value=Math.max(U.force.value*Math.exp(-dt*1.7),sp);if(seen){gx+=((tm.x/vw)*.9-gx)*.04;gy+=((tm.y/vh)*.6-gy)*.04}cam.position.x=gx;cam.position.y=gy;cam.lookAt(0,0,0)}
  g.render(scene,cam);requestAnimationFrame(f)})()}
-</script><script src="version-switcher.js"></script>
+</script><script src="version-switcher.js?v=6"></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7H4KJRHE04"></script>
 <script>
