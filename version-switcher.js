@@ -2,7 +2,7 @@
    When you have picked one: delete this file, its <script> tag in each page,
    and the pages you no longer need. The chosen design must be index.html. */
 (() => {
-  const versions = [['./', 'Laptop'], ['shelf.html', 'Shelf'], ['big-name.html', 'Big name'], ['particles.html', 'Particles']];
+  const versions = [['./', 'Laptop'], ['shelf.html', 'Shelf'], ['big-name.html', 'Big name'], ['particles.html', 'Particles'], ['glass.html', 'Glass']];
   const page = location.pathname.split('/').pop().replace(/\.html$/, '');
   const current = Math.max(0, versions.findIndex(([href]) => href.replace('.html', '') === page));
   const host = document.createElement('div');
