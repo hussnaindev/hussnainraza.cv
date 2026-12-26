@@ -178,7 +178,7 @@ function paint(){const y=cl(scrollY/seg())*5.4,d=ez(cl(y/1.25)),i=Math.min(3,Mat
  if(i!==cur){cur=i;fill(i)}}
 fill(0);size();addEventListener('resize',size);document.fonts.ready.then(size);addEventListener('scroll',()=>requestAnimationFrame(paint),{passive:true});
 const go=i=>scrollTo({top:(1.25+1.04*i+.5)/5.4*seg()});const [a,b]=$$('.pn button');a.onclick=()=>cur?go(cur-1):scrollTo({top:0});b.onclick=()=>cur<3?go(cur+1):$('#work').scrollIntoView();
-</script><script src="version-switcher.js?v=5"></script>
+</script><script src="version-switcher.js?v=6"></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7H4KJRHE04"></script>
 <script>

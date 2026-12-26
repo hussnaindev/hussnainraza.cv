@@ -183,7 +183,7 @@ function open_(){const o=T[act];$('.txt').innerHTML=`<div class="sub">${o.k}</di
  dlg.animate([{clipPath:c,transform:'rotate(-4.5deg)'},{clipPath:'inset(0)',transform:'none'}],{duration:1000,easing:'cubic-bezier(.76,0,.18,1)'});[...$('.txt').children].forEach((x,i)=>x.animate([{clipPath:'inset(0 0 100% 0)',transform:'translateY(60px)'},{clipPath:'inset(-10%)',transform:'none'}],{duration:900,delay:560+i*75,easing:E,fill:'both'}));$('.poster').animate([{clipPath:'circle(0 at 40% 40%)',transform:'rotate(-6deg)'},{clipPath:'circle(130% at 40% 40%)',transform:'none'}],{duration:1100,delay:450,easing:E,fill:'both'})}
 function shut(e){e&&e.preventDefault();if(still)return dlg.close();const [c]=rc();dlg.animate([{clipPath:'inset(0)'},{clipPath:c,transform:'rotate(-4.5deg)'}],{duration:750,easing:'cubic-bezier(.76,0,.18,1)'}).onfinish=()=>dlg.close()}
 $('.x').onclick=shut;dlg.addEventListener('cancel',shut);document.fonts.ready.then(()=>setAct(act<0?0:act,1));
-</script><script src="version-switcher.js?v=5"></script>
+</script><script src="version-switcher.js?v=6"></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7H4KJRHE04"></script>
 <script>
